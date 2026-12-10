@@ -18,7 +18,7 @@ An intelligent, interactive system that helps technicians diagnose and repair fa
 - [Configuration](#configuration)
 - [Security Notes](#security-notes)
 - [Future Work](#future-work)
-- [License](#license)
+
 
 ---
 
@@ -53,15 +53,6 @@ This project addresses that problem by:
 5. **Highlighting:** `ModelController.cs` finds the damaged part by name and changes its material to red.
 6. **Repair guidance:** The technician presses **Show Repair Steps**, and the matching Blender animation plays.
 
-### Example JSON Payload
-
-```json
-{
-  "damaged_part": "Gearbox_Cog_3",
-  "repair_scene": "Disassemble_Gearbox",
-  "timestamp": "2026-12-10T10:30:00Z"
-}
-```
 
 ## Technology Stack
 
@@ -184,9 +175,6 @@ The script chooses a random part, writes the fault to the Gist, and prints the r
 - Replace the Gist backend with Firebase for real-time updates
 - Add a voice or text interface for technician notes
 
-## License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
 ## Acknowledgements
 
